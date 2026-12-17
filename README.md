@@ -4,7 +4,7 @@
 
 > **Public beta coming soon.** The first release is being prepared and tested. Watch this repository for updates.
 
-[Releases / Downloads](https://github.com/spaider246/ExilePath/releases) · [Report a bug or suggest a feature](https://github.com/spaider246/ExilePath/issues)
+[Releases / Downloads](https://github.com/spaider246/ExilePath/releases) · [Report a bug or suggest a feature](https://github.com/spaider246/ExilePath/issues) · [Community discussions](https://github.com/spaider246/ExilePath/discussions)
 
 ## Features
 - Campaign guide, automatic local log detection and progress tracking.
@@ -14,6 +14,20 @@
 - Currency market estimates (internet connection required).
 - 12 interface languages with Windows-language selection and English fallback.
 - Optional voice assistance with compatible local voices.
+
+## Screenshots — ExilePath 1.0.0 Beta
+
+![Campaign progression and reward tracker](screenshots/01-campaign.png)
+
+| Quest OCR | Objectives |
+| --- | --- |
+| [![Quest OCR](screenshots/02-quest-ocr.png)](screenshots/02-quest-ocr.png) | [![Objectives](screenshots/03-objectives.png)](screenshots/03-objectives.png) |
+| **Atlas progression** | **Beginner guide** |
+| [![Atlas progression](screenshots/04-atlas.png)](screenshots/04-atlas.png) | [![Beginner guide](screenshots/05-guide.png)](screenshots/05-guide.png) |
+| **Campaign regex and tools** | **Interface languages** |
+| [![Campaign regex and tools](screenshots/06-regex-tools.png)](screenshots/06-regex-tools.png) | [![Interface languages](screenshots/07-languages.png)](screenshots/07-languages.png) |
+
+*Actual app screenshots. Character name removed for privacy. Currency prices are historical snapshots; click any image to enlarge.*
 
 ## How it works — no game modification
 ExilePath runs as a separate desktop app. It reads the local Client.txt log in read-only mode and recognizes visible text using OCR.
