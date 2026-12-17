@@ -1,11 +1,12 @@
-# ExilePath 1.0.0 Beta screenshots
+# ExilePath screenshots
 
-Real screenshots of the Windows desktop app. The character name has been removed for privacy. Currency prices shown are historical snapshots.
+Real screenshots of the Windows desktop app. Character names and internal ExilePath version labels have been removed. Currency prices are historical snapshots. The campaign regex preview comes from an earlier build.
 
-- Campaign progress
+- Campaign progress and automatic league recognition
 - Quest OCR
 - Objectives
 - Atlas progression
 - Beginner guide
-- Campaign regex and tools
+- Campaign regex
 - Interface languages
+- Tools
