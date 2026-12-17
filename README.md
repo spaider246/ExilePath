@@ -1,17 +1,17 @@
 # ExilePath — PoE 2 Progression Assistant
 
+> [!WARNING]
+> **ExilePath 1.0.0 beta has been withdrawn. Please do not use the old version.** The installer has been removed. We are preparing and testing version 1.0.1 to replace periodic OCR with one explicit manual keypress per screen read, following [GGG's current third-party tool policy](https://www.pathofexile.com/developer/docs). There is no public download until testing is complete.
+
 **A standalone Windows desktop companion by SPAIdER24.** From your first steps in the campaign to the Atlas.
 
-> **ExilePath 1.0.0 Public Beta** — visit Releases for the Windows installer, SHA-256 checksum and release notes.
-
-[Releases / Downloads](https://github.com/spaider246/ExilePath/releases) · [Report a bug or suggest a feature](https://github.com/spaider246/ExilePath/issues) · [Community discussions](https://github.com/spaider246/ExilePath/discussions)
+[Release status](https://github.com/spaider246/ExilePath/releases) · [Report a bug or suggest a feature](https://github.com/spaider246/ExilePath/issues) · [Community discussions](https://github.com/spaider246/ExilePath/discussions)
 
 ## Features
 
-- Campaign guide, automatic local log detection and progress tracking.
-- Automatic character league recognition when you open the character panel (C), including a reminder for permanent leagues such as Standard. The character league and currency market league are shown separately.
-- Quest assistance using screen OCR and manual controls.
-- Permanent reward checklist, Atlas tracking and endgame guide.
+- Campaign guide, local read-only log detection and progress tracking.
+- Character league recognition, with a reminder for permanent leagues such as Standard. In the forthcoming version, screen OCR will require one explicit manual keypress.
+- Quest assistance, permanent reward checklist, Atlas tracking and endgame guide.
 - Campaign item-search regex presets with explanations.
 - Currency market estimates and price history (internet connection required).
 - 12 interface languages with Windows-language selection and English fallback.
@@ -27,30 +27,24 @@
 | [![Quest OCR](screenshots/02-quest-ocr.png)](screenshots/02-quest-ocr.png) | [![Objectives](screenshots/03-objectives.png)](screenshots/03-objectives.png) |
 | **Atlas progression** | **Beginner guide** |
 | [![Atlas progression](screenshots/04-atlas.png)](screenshots/04-atlas.png) | [![Beginner guide](screenshots/05-guide.png)](screenshots/05-guide.png) |
-| **Campaign regex (earlier build)** | **Interface languages** |
+| **Campaign regex** | **Interface languages** |
 | [![Campaign regex](screenshots/06-regex-tools.png)](screenshots/06-regex-tools.png) | [![Interface languages](screenshots/07-languages.png)](screenshots/07-languages.png) |
 
 [![Tools menu](screenshots/08-tools.png)](screenshots/08-tools.png)
 
-*Actual app screenshots. Character names and internal ExilePath version labels have been removed. Currency prices are historical snapshots; click an image to enlarge.*
+*Historical screenshots of withdrawn development builds, not the upcoming release. Character names and internal version labels have been removed. Currency prices are historical snapshots.*
 
-## Getting started
+## How it works
 
-Download the Windows installer and checksum from Releases. Requires 64-bit Windows 10/11, .NET Framework and Windows PowerShell. OCR recognition uses English game text; compatible OCR and voices must be available locally. Open the character panel (C) for automatic league recognition. New users start with empty profiles; existing ExilePath profiles are kept.
+ExilePath runs independently as a desktop app. It reads local game logs in read-only mode. The forthcoming update is intended to recognize visible English game text only upon explicit manual request, with no automatic screen polling.
 
-The public beta does not have a publicly trusted digital code signature. Windows may show a warning. Verify the SHA-256 checksum and keep Windows security protections enabled.
+- Does not modify game files.
+- Does not inject code or read/write the game's process memory.
+- Does not automate gameplay, simulate keystrokes/clicks or control your character.
+- No game-account credentials or ExilePath account required.
+- Settings and progress are stored separately. Optional market and artwork features use third-party online services.
 
-## How it works — no game modification
-
-ExilePath runs as a separate desktop app. It reads the local Client.txt log in read-only mode and recognizes visible text using OCR.
-
-- **Does not modify game files.**
-- **Does not inject code or read/write the game's process memory.**
-- **Does not automate gameplay, simulate keystrokes/clicks or control your character.**
-- Does not require your game account credentials or an ExilePath account.
-- Stores its own settings and progress separately. Optional market and artwork features contact third-party online services.
-
-This is not an endorsement or guarantee of compliance by Grinding Gear Games.
+No guarantee of compliance or account safety is made. Do not use 1.0.0; await the replacement build.
 
 ## Feedback
 
@@ -58,9 +52,7 @@ Use Issues to report bugs, suggest improvements or report translation problems. 
 
 ## Informacje po polsku
 
-ExilePath to niezależny program pomagający w kampanii i endgame PoE 2. Publiczna wersja 1.0.0 Beta jest przeznaczona dla Windows. Pobieranie: Releases, zgłoszenia błędów: Issues, komentarze: Discussions. Automatyczne wykrywanie ligi działa po otwarciu panelu postaci (C) w angielskiej wersji gry.
-
-**Program nie ingeruje w pliki ani pamięć gry, nie automatyzuje rozgrywki i nie steruje postacią.** Wykorzystuje wyłącznie odczyt lokalnych logów gry oraz rozpoznawanie tekstu z ekranu (OCR). Nie wymaga danych logowania do gry. Dane aplikacji są przechowywane oddzielnie, a opcjonalne ceny i grafiki korzystają z zewnętrznych serwisów.
+**Publiczna beta 1.0.0 została wycofana. Nie używaj tej wersji.** Przygotowujemy poprawkę 1.0.1, aby odczyt ekranu OCR wykonywał się wyłącznie po jednym ręcznym naciśnięciu klawisza. Do czasu zakończenia testów pobieranie jest wstrzymane. ExilePath odczytuje lokalne logi gry w trybie tylko do odczytu i nie steruje postacią. Nie wymagamy danych logowania do gry.
 
 ---
 
