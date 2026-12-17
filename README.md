@@ -15,13 +15,24 @@
 - 12 interface languages with Windows-language selection and English fallback.
 - Optional voice assistance with compatible local voices.
 
-ExilePath runs as a separate desktop app. No ExilePath account is required.
+## How it works — no game modification
+ExilePath runs as a separate desktop app. It reads the local Client.txt log in read-only mode and recognizes visible text using OCR.
+
+- **Does not modify game files.**
+- **Does not inject code or read/write the game's process memory.**
+- **Does not automate gameplay, simulate keystrokes/clicks or control your character.**
+- Does not require your game account credentials or an ExilePath account.
+- Stores its own settings and progress separately. Optional market and artwork features contact third-party online services.
+
+This is not an endorsement or guarantee of compliance by Grinding Gear Games.
 
 ## Feedback
 Use Issues to report bugs, suggest improvements or report translation problems. Include the app version, Windows version, languages, steps to reproduce and an anonymized screenshot if useful. Do not upload private gameplay logs, profiles, certificates or account data.
 
 ## Informacje po polsku
 ExilePath to niezależny program pomagający w kampanii i endgame PoE 2. Wersja publiczna jest w przygotowaniu. Pobieranie będzie dostępne w Releases, a zgłoszenia błędów i sugestie w Issues.
+
+**Program nie ingeruje w pliki ani pamięć gry, nie automatyzuje rozgrywki i nie steruje postacią.** Wykorzystuje wyłącznie odczyt lokalnych logów gry oraz rozpoznawanie tekstu z ekranu (OCR). Nie wymaga danych logowania do gry. Dane aplikacji są przechowywane oddzielnie, a opcjonalne ceny i grafiki korzystają z zewnętrznych serwisów.
 
 ---
 ExilePath is an unofficial fan-made utility, not affiliated with or endorsed by Grinding Gear Games. Path of Exile and related trademarks belong to their respective owners.
